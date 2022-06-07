@@ -1,5 +1,3 @@
-# User documentation
-
 # Build/deploy documentation
 
 ## Fleet management software
@@ -38,6 +36,15 @@
     source install/setup.bash
     sh src/worker_node/launch/amos.launch.sh
 
-A full walkthrough of this step can be seen in our build process image.
+A full walkthrough of this step can be seen in our build process video https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/Deliverables/sprint-05/build-process-video.mkv.
+
+# User documentation
+
+## Fleet management software
+![Fleet_management_frontend](https://user-images.githubusercontent.com/92729241/172390627-136cfba1-492a-4561-a7ae-71f69ff26c6a.png)
+TODO
+
+## Turtlebot
+TODO
 
 # Design documentation
