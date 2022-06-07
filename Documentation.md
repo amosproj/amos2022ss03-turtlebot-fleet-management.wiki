@@ -42,7 +42,8 @@ A full walkthrough of this step can be seen in our build process video https://g
 
 ## Fleet management software
 ![Fleet_management_frontend](https://user-images.githubusercontent.com/92729241/172390627-136cfba1-492a-4561-a7ae-71f69ff26c6a.png)
-TODO
+
+The fleet management software fronend can be accessed by the user in a browser at 127.0.0.1:8080. The map shows the available stations like pick_up or storage and the paths between them. The user can specify a source and destination through two drop down menus and generate an order to the Turtlebot with the green button. The path to be driven is visualized in red.
 
 ## Turtlebot
 TODO
