@@ -52,3 +52,16 @@ The fleet management software fronend can be accessed by the user in a browser a
 The map of the room created with the Sick Map Engineering Tool must be loaded into Sick LiDAR-LOC. Furthermore the initial position of the robot in the room has to be set. For legal reasons, the instructions can be found on the Sick extranet https://extranet.sick.com/ instead of in this public Github repo. 
 
 # Design documentation
+
+The software consists of two components, the fleet management software and the turtlebot control software.
+
+The fleet management backend coordinates a fleet of up to five turtlebots by:
+* receiving requests from a user from the fleet managment frontend already shown before
+* planning global routes from A to B
+* sending global routes to turtlebots
+* scheduling turtlebots to fulfill tasks and recharge
+* keeping track where the turtlebots are and what their current state is
+
+The turtlebot control software fullfils orders by:
+* determining the direction of the next node and turning the robot in the right direction
+* driving straight between nodes
