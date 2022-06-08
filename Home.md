@@ -2,6 +2,8 @@
 
 ## Fleet management software
 
+Requirement: Linux distribution such as Ubuntu with python3 including pip preinstalled
+
 1. Clone repo
 
     git clone https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management
@@ -19,6 +21,8 @@
     
     open 127.0.0.1:8080 in browser
 ## Turtlebot
+
+Requirement: turtlebot with ROS2 preinstalled
 
 1. Connect
 
@@ -77,5 +81,5 @@ The turtlebot control software fullfils orders by:
 * driving straight between nodes
 
 It consists of two modules:
-* mqtt establishes MQTT connection with broker using [mqtt_bridge](https://github.com/groove-x/mqtt_bridge)and de/encode msgs using [vda5050_msgs](https://github.com/ipa320/vda5050_msgs)
+* mqtt establishes MQTT connection with broker using [mqtt_bridge](https://github.com/groove-x/mqtt_bridge) and de/encode msgs using [vda5050_msgs](https://github.com/ipa320/vda5050_msgs)
 * worker fulfills orders as described before
