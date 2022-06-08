@@ -72,7 +72,7 @@ It consists of five modules:
 * vmap ingress module reads vmap file of the room and converts it to a graph
 * graph contains classes for graph storage and traversal
 * VDA5050 creates VDA5050 JSON strings from Python dicts, reads VDA5050 packets to dict
-* webserver receives and executes requests from the frontend
+* webserver receives and executes web requests from the frontend
 * mqtt establishes MQTT connection with broker. Receives VDA5050 packets and forwards them to worker module. Sends outgoing VDA5050 packets
 * worker fulfills requests, plans and manages everything
 
