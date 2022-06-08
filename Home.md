@@ -22,7 +22,7 @@ Requirement: Linux distribution such as Ubuntu with python3 including pip preins
     open 127.0.0.1:8080 in browser
 ## Turtlebot
 
-Requirement: turtlebot with ROS2 preinstalled
+Requirement: Turtlebot with ROS2 preinstalled
 
 1. Connect
 
@@ -53,7 +53,7 @@ A full walkthrough of this step can be seen in our build process video https://g
 The fleet management software fronend can be accessed by the user in a browser at 127.0.0.1:8080. The map shows the available stations like pick_up or storage and the paths between them. The user can specify a source and destination through two drop down menus and generate an order to the Turtlebot with the green button. The path to be driven is visualized in red.
 
 ## Turtlebot
-The map of the room created with the Sick Map Engineering Tool must be loaded into Sick LiDAR-LOC. Furthermore the initial position of the robot in the room has to be set. For legal reasons, the instructions can be found on the Sick extranet https://extranet.sick.com/ instead of in this public Github repo. 
+The map of the room created with the Sick Map Engineering Tool (SMET) must be loaded into Sick LiDAR-LOC. Furthermore the initial position of the robot in the room has to be set. For legal reasons, these instructions can be found on the Sick extranet https://extranet.sick.com/ instead of in this public Github repo. 
 
 # Design documentation
 
@@ -69,7 +69,7 @@ The fleet management backend coordinates a fleet of up to five turtlebots by:
 * keeping track where the turtlebots are and what their current state is
 
 It consists of five modules:
-* vmap ingress module reads vmap file of the room and converts it to a graph
+* vmap ingress module reads vmap file created with Sick SMET and converts it to a graph
 * graph contains classes for graph storage and traversal
 * VDA5050 creates VDA5050 JSON strings from Python dicts, reads VDA5050 packets to dict
 * webserver receives and executes web requests from the frontend
