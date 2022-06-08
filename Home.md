@@ -11,7 +11,7 @@
 
     pip3 install -r /requirements.txt
 3. Run tests
-
+ 
     python3 test.py
 4. Start fleet management
 
@@ -70,12 +70,12 @@ It consists of five modules:
 * VDA5050 creates VDA5050 JSON strings from Python dicts, reads VDA5050 packets to dict
 * webserver receives and executes requests from the frontend
 * mqtt establishes MQTT connection with broker. Receives VDA5050 packets and forwards them to worker module. Sends outgoing VDA5050 packets
-* worker fulfills request async, plans and manages everything
+* worker fulfills requests, plans and manages everything
 
 The turtlebot control software fullfils orders by:
 * determining the direction of the next node and turning the robot in the right direction
 * driving straight between nodes
 
 It consists of two modules:
-* mqtt establishes MQTT connection with broker using (https://github.com/groove-x/mqtt_bridge)[mqtt_bridge] and de/encode msgs using (https://github.com/ipa320/vda5050_msgs)[vda5050_msgs]
+* mqtt establishes MQTT connection with broker using [mqtt_bridge](https://github.com/groove-x/mqtt_bridge)and de/encode msgs using [vda5050_msgs](https://github.com/ipa320/vda5050_msgs)
 * worker fulfills orders as described before
