@@ -66,4 +66,3 @@ sh src/worker_node/launch/amos.launch.sh
 
 # Tutorial
 A full walkthrough of this documentation can be seen in our [build process video](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/Deliverables/sprint-05/build-process-video.mkv).
-<a href="http://example.com/" target="_blank" rel="noopener">Link</a>
