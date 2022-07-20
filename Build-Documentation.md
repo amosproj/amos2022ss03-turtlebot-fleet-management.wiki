@@ -2,7 +2,7 @@
 
 Requirement: Linux distribution such as Ubuntu with python3 including pip preinstalled
 
-## 1. Clone Repository
+### 1. Clone Repository
 ```
 git clone https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management
 ```
@@ -11,7 +11,7 @@ and navigate to the fleet management folder
 cd amos2022ss03-turtlebot-fleet-management/FleetMgmnt
 ```
 
-## 2. Install Dependencies
+### 2. Install Dependencies
 
 ```
 pip3 install -r requirements.txt
