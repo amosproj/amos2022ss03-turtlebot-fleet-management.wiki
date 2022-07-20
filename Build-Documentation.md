@@ -41,6 +41,9 @@ ssh username@IP
 (In our case: `sick@192.168.0.10x` with x is 1 or 2 based on the turtlebot you want to use)
 
 ### 2. Clone Repository again
+```
+git clone https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management
+```
 
 ### 3. Replace our ROS module
 ```
