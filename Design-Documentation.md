@@ -1,6 +1,12 @@
-The software consists of two components, the fleet management software and the turtlebot control software.
-
 ![Block drawio](https://user-images.githubusercontent.com/92729241/172575315-6a446f7f-347f-421e-923d-1e7bfe096d65.png)
+
+The project consists of two main components, the Fleet Management System and the Turtlebot Control System.
+
+# Fleet Management
+
+The fleet management system is built as a web application and consists of a frontend and backend.
+
+## Backend 
 
 The fleet management backend coordinates a fleet of up to five turtlebots by:
 * receiving requests from a user from the fleet managment frontend already shown before
@@ -16,6 +22,14 @@ It consists of five modules:
 * webserver receives and executes web requests from the frontend
 * mqtt establishes MQTT connection with broker. Receives VDA5050 packets and forwards them to worker module. Sends outgoing VDA5050 packets
 * worker fulfills requests, plans and manages everything
+
+## Frontend
+
+The fleet management frontend displays ... and gives ... options. <br>
+Is Build with ....
+
+
+# Turtlebot Control Software
 
 The turtlebot control software fullfils orders by:
 * determining the direction of the next node and turning the robot in the right direction
