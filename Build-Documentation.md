@@ -1,6 +1,7 @@
 # Fleet Management Software
 
-Requirement: Linux distribution such as Ubuntu with python3 including pip preinstalled
+You can run the fleet management system with either Python or Docker. <br>
+After following these steps, you can access the Fleet Management over [127.0.0.1:8080](http://127.0.0.1:8080) in your browser.
 
 ### 1. Clone Repository
 ```
@@ -11,28 +12,32 @@ and navigate to the fleet management folder
 cd amos2022ss03-turtlebot-fleet-management/FleetMgmnt
 ```
 
-### 2. Install Dependencies
+## Using Python
+Requirement: Python3 including pip installed
+
+### 2. Install required Dependencies
 
 ```
 pip3 install -r requirements.txt
 ```
-
-### 3. Run Unit-Tests
- 
-```
-python3 test.py
-```
     
-### 4. Start Fleet Management
+### 3. Run the main File
 ``` 
 python3 main.py 
 ```
-Now you can open 127.0.0.1:8080 in your browser.
+
+## Using Docker
+Requirement: Docker installed
+
+### 2. Create and start the Docker Container
+```
+docker compose up
+```
 
 
 # Turtlebot
 
-Requirement: Turtlebot with ROS2 preinstalled
+Requirement: Turtlebot with ROS2 installed
 
 ### 1. Connect to Turtlebot via SSH
 ```
@@ -40,7 +45,7 @@ ssh username@IP
 ```
 (In our case: `sick@192.168.0.10x` with x is 1 or 2 based on the turtlebot you want to use)
 
-### 2. Clone Repository again
+### 2. Clone Repository
 ```
 git clone https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management
 ```
