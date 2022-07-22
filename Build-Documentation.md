@@ -37,7 +37,7 @@ docker compose up
 
 # Turtlebot
 
-Requirement: Turtlebot with ROS2 installed
+Requirement: Turtlebot with ROS2, [sick_lidar_localization](https://github.com/SICKAG/sick_lidar_localization) and [kobuki_ros](https://github.com/kobuki-base/kobuki_ros) installed.
 
 ### 1. Connect to Turtlebot via SSH
 ```
@@ -50,15 +50,21 @@ ssh username@IP
 git clone https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management
 ```
 
-### 3. Replace our ROS module
+### 3. Add / Replace our ROS modules
 ```
 rm -rf dev_ws/src/worker_node
 ```
 ```
-cp -r amos2022ss03-turtlebot-fleet-management/TurtleBot/dev_ws/worker_node dev_ws/src
+rm -rf dev_ws/src/mqtt_bridge
+```
+```
+cp -r amos2022ss03-turtlebot-fleet-management/TurtleBot/dev_ws/ dev_ws/src/
 ```
 
 ### 4. Build ROS packages
+```
+cd dev_ws
+```
 ```
 colcon build --cmake-args " -DROS_VERSION=2" --event-handlers console_direct+ --symlink-install 
 ```
@@ -69,7 +75,7 @@ Wait a few minutes, it's faster on subsequent calls but we wanted to show the co
 source install/setup.bash
 ```
 ```
-sh src/worker_node/launch/amos.launch.sh
+ros2 launch worker_node amos.launch.py
 ```
 
 # Tutorial
