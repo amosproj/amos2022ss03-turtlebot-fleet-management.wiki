@@ -5,27 +5,29 @@ The two systems are interconnected by a wifi which is powered by OpenWRT and com
 
 # Fleet Management
 
-The fleet management system is built as a web application and is divided into a frontend and a backend.
+The Fleet Management System is built as a web application and is divided into a frontend and a backend.
 
 ## Backend 
-The fleet management backend is written in Python
 
-The fleet management backend coordinates a fleet of up to five turtlebots by:
-* receiving requests from a user from the fleet managment frontend already shown before
-* planning global routes from station A to B
-* sending global routes to turtlebots
-* scheduling turtlebots to fulfill tasks and recharge
-* keeping track where the turtlebots are and what their current state is
+The Fleet Management backend coordinates a fleet of up to five turtlebots by:
+* Receiving driving requests from a user
+* Planning global routes from station A to B
+* Avoiding collisions between two robots 
+* Sending order updates to the turtlebots 
+* Scheduling turtlebots to fulfill tasks and recharge
+* Keeping track of the turtlebots positions and current state
+
+The Fleet Management backend is completely written in Python3. All the additional used python packages are listed in the [requirements.txt](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/requirements.txt).
 
 The most important modules are:
 * **Main** ([main.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/main.py)) <br>
 Starting point of the whole Fleet Management. Reads in the config file, creates the graph using [vmap_importer](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/vmap_importer.py), creates the AGVs based on the config and starts all the threads.
 
 * **Webserver** ([webserver.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/webserver.py)) <br>
-Is responsible for starting the webserver and receiving and executing requests from the frontend.
+Starts the webserver and receive and executes requests from the frontend. Uses [Flask](https://flask.palletsprojects.com/en/2.1.x/) for building the webserver.
 
 * **MQTT** ([mqtt.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/mqtt.py)) <br> 
-Establishes the MQTT connection with the broker, receives and handles incoming VDA5050 packets and sends outgoing ones.
+Establishes the MQTT connection with the broker, receives and handles incoming VDA5050 packets and sends outgoing ones. Uses [Paho MQTT](https://www.eclipse.org/paho/) for building up the MQTT connection.
 
 * **Worker** ([worker.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/worker.py))<br>
 Distributes pending orders to the AGVs and provides functions to get the needed informations for the UI.
