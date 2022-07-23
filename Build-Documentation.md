@@ -1,6 +1,6 @@
-# Fleet Management Software
+# Fleet Management
 
-You can run the fleet management system with either Python or Docker. <br>
+You can run the Fleet Management System with either Python or Docker. <br>
 After following these steps, you can access the Fleet Management over [127.0.0.1:8080](http://127.0.0.1:8080) in your browser.
 
 ### 1. Clone Repository
