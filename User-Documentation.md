@@ -28,6 +28,14 @@ from 0, then 1 and so on. Update refers to the update in the particular Order ID
 7. Resend button allows a user to resend the order. In that case, Update in ID (Update) column will be updated.
 8. Cancel button will terminate the current order.
 
+### Summary of Different Fields Inside AGVs Table
+1. AGV ID is the same as AGV inside Orders table.
+2. If the worker node is running on Turtlebot, the Connection Status shows "Connected" otherwise it would show "Offline". 
+3. Battery Status shows the battery percentage dynamically.
+4. If the Turtlebot is not powered in and is driving, "Charging Status" will show "Discharging". When it's plugged in, it will show "Charging".
+5. Velocity shows the current velocity of Turtlebot.
+
+
 
 
 
