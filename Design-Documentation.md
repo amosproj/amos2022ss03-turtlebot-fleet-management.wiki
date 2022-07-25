@@ -1,4 +1,4 @@
-![Block drawio](https://user-images.githubusercontent.com/92729241/172575315-6a446f7f-347f-421e-923d-1e7bfe096d65.png)
+![Block drawio](https://user-images.githubusercontent.com/66016784/180813926-471eda8f-7ffa-4e4a-ac08-8a859a0cf4d6.png)
 
 The project consists of two main components, the Fleet Management System (FMS) running on a Raspberry Pi and the Turtlebot Control System running directly on the robots. 
 The two systems are interconnected by a wifi which is powered by OpenWRT and communicate which each other over MQTT by using VDA5050 messages.
