@@ -17,7 +17,7 @@ Once an order has been created, the user can find it under the "Order" table.
 
 ![Capture 3JPG](https://user-images.githubusercontent.com/93055603/180784124-5461b9e8-cbe1-440d-aa24-5adc181feb93.JPG)
 
-### Summary of Different Fields Inside Orders Table
+### Orders Table
 1. The ID (Update) consists of two ID's. ID refers to the order number that was generated in the sequence of Orders i.e. it should start
 from 0, then 1 and so on. Update refers to the update in the particular Order ID - by pressing the Resend Button.
 2. AGV is the current AGV serial number. It could be either 1 or 2 (Depending on which AGV was sent an order during order generation).
@@ -28,7 +28,7 @@ from 0, then 1 and so on. Update refers to the update in the particular Order ID
 7. Resend button allows a user to resend the order. In that case, Update in ID (Update) column will be updated.
 8. Cancel button will terminate the current order.
 
-### Summary of Different Fields Inside AGVs Table
+### AGVs Table
 1. AGV ID is the same as AGV inside Orders table.
 2. If the worker node is running on Turtlebot, the Connection Status shows "Connected" otherwise it would show "Offline". 
 3. Battery Status shows the battery percentage dynamically.
