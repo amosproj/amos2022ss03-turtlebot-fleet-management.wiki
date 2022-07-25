@@ -6,7 +6,6 @@
 The Fleet Management fronend can be accessed by the user in a browser at 127.0.0.1:8080. The map shows the available stations like pick_up or dropoff and the paths between them. 
 In order to create an order, click on the "Create order" button.
 
-
 ![Create order](https://user-images.githubusercontent.com/93055603/180779824-337a8cc0-4d72-4066-9a2c-51037a21c91a.JPG)
 
 The user can specify a source (From Station), destination (From Destination) through two drop down menus and enter the AGV number. The order will be generated once the user clicks on the blue button. The path to be driven is visualized as highlighted.
