@@ -6,7 +6,7 @@
 The Fleet Management fronend can be accessed by the user in a browser at 127.0.0.1:8080. The map shows the available stations like pick_up or dropoff and the paths between them.
 
 ## Order Creation
-In order to create an order, click on the "Create order" button.
+In order to create an order, click on "Create order" button.
 
 ![Create order](https://user-images.githubusercontent.com/93055603/180779824-337a8cc0-4d72-4066-9a2c-51037a21c91a.JPG)
 
