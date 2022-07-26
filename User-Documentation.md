@@ -1,6 +1,7 @@
 # Fleet Management
 
-![Capture1](https://user-images.githubusercontent.com/93055603/180780969-25c11072-5017-413b-9cf6-34f7ea3a8fac.JPG)
+![image](https://user-images.githubusercontent.com/93055603/180994387-ea8b6438-1b47-4391-b6d0-5cc741de716f.png)
+
 
 
 The Fleet Management fronend can be accessed by the user in the browser at [127.0.0.1:8080](http://127.0.0.1:8080). The map shows the driving course with the available stations like "pick_up" or "dropoff".
