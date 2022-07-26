@@ -39,7 +39,7 @@ Provides the structure for the driving course and all the required functions whi
 Provides the structure for a driving order and does the main part of avoiding collisions between different orders.
 
 * **AGV** ([AGV.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/models/AGV.py)) <br>
-Provides the structure for an AGV and handles the correct execution of the to the AGV assigned orders.
+Provides the structure for an AGV and handles the correct execution of the orders assigned to the AGVs.
 
 ## Frontend
 
