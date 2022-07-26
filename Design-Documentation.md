@@ -30,7 +30,7 @@ Starts the webserver and receive and executes requests from the frontend. Uses [
 Establishes the MQTT connection with the broker, receives and handles incoming VDA5050 packets and sends outgoing ones. Uses [Paho MQTT](https://www.eclipse.org/paho/) for building up the MQTT connection.
 
 * **Worker** ([worker.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/worker.py))<br>
-Distributes pending orders to the AGVs and provides functions to get the needed informations for the UI.
+Distributes pending orders to the AGVs and handles the correct execution of the assigned orders for an agv.
 
 * **Graph** ([TurtleGraph.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/models/TurtleGraph.py)) <br>
 Provides the structure for the driving course and all the required functions which are related to that.
@@ -38,8 +38,6 @@ Provides the structure for the driving course and all the required functions whi
 * **Order** ([Order.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/models/Order.py)) <br>
 Provides the structure for a driving order and does the main part of avoiding collisions between different orders.
 
-* **AGV** ([AGV.py](https://github.com/amosproj/amos2022ss03-turtlebot-fleet-management/blob/main/FleetMgmnt/models/AGV.py)) <br>
-Provides the structure for an AGV and handles the correct execution of the orders assigned to the AGV.
 
 ## Frontend
 
